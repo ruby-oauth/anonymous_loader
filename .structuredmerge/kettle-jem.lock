@@ -75,6 +75,7 @@ template_state:
     - gemfiles/modular/x_std_libs.gemfile
     - gemfiles/modular/x_std_libs/r2.3/libs.gemfile
     - mise.toml
+    - sig/anonymous_loader.rbs
   config_defaults:
     patterns:
     - path: certs/**
