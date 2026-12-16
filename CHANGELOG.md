@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.6] - 2026-12-16
+
+- TAG: [v0.1.6][0.1.6t]
+- COVERAGE: 96.33% -- 105/109 lines in 2 files
+- BRANCH COVERAGE: 81.58% -- 31/38 branches in 2 files
+- 100.00% documented
+
+### Added
+
 - kettle-jem-template-20261206-002 - New optional `templates.include` / `templates.exclude` config keys layer durable per-project deviations over the template profile's default entries; both are re-applied on every templating run. Typical use: monorepos that lint at the root can exclude member RuboCop configs (`exclude: [.rubocop, .rubocop.yml, .rubocop_rspec.yml]`) without the profile sync restoring them.
 
 - kettle-jem-template-20261214-001 - Templating now adds new template defaults to `patterns` and `license_eye.dependency_licenses` in `.structuredmerge/kettle-jem.yml`, keeps project-added items, and drops only items the template itself removed (tracked under `config_defaults` in `.structuredmerge/kettle-jem.lock`). Empty `.github/FUNDING.yml` platform values (`open_collective`, `ko_fi`, `liberapay`, `buy_me_a_coffee`) are filled from configured funding values; existing values are never overwritten.
@@ -62,8 +81,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261215-001 - Default CI platforms to Linux for projects without a platform selection; macOS and Windows can be enabled in kettle-jem configuration.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -99,8 +116,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261213-001 - `.gitignore` no longer ignores the main `Gemfile.lock`: templating removes legacy `Gemfile.lock`, `/Gemfile.lock`, and `**/Gemfile.lock` rules, because the lockfile must be committed.
 
 - kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the `ruby-openid` gem in `ruby-openid2/`), passing nomono a `subdirs:` map, so the family `*_DEV` variable resolves them locally.
-
-### Security
 
 ## [0.1.5] - 2026-10-25
 
@@ -277,7 +292,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - Added the initial anonymous namespace loader API with explicit path,
   RubyGems metadata, and `$LOAD_PATH` resolution strategies.
 
-[Unreleased]: https://github.com/ruby-oauth/anonymous_loader/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/ruby-oauth/anonymous_loader/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/ruby-oauth/anonymous_loader/compare/v0.1.5...v0.1.6
+[0.1.6t]: https://github.com/ruby-oauth/anonymous_loader/releases/tag/v0.1.6
 [0.1.5]: https://github.com/ruby-oauth/anonymous_loader/compare/v0.1.4...v0.1.5
 [0.1.5t]: https://github.com/ruby-oauth/anonymous_loader/releases/tag/v0.1.5
 [0.1.4]: https://github.com/ruby-oauth/anonymous_loader/compare/v0.1.3...v0.1.4
