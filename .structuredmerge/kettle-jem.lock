@@ -8,8 +8,17 @@ template_state:
     last_entry_date: '2026-12-17'
   maintenance_changelog:
     kettle-jem/template:
+    - ".duel.rb"
+    - ".github/workflows/perf-comment.yml"
+    - ".github/workflows/perf.yml"
+    - ".rubocop.yml"
+    - Appraisal.root.gemfile
+    - Appraisals
     - Gemfile
+    - README.md
+    - Rakefile
     - anonymous_loader.gemspec
+    - duel/boot_duel.rb
     - gemfiles/modular/coverage_local.gemfile
     - gemfiles/modular/debug.gemfile
     - gemfiles/modular/duel.gemfile
